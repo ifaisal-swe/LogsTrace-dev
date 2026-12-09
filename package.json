@@ -28,7 +28,7 @@
     "@mastra/mcp": "^2.2.0",
     "@nuxt/ui": "^4.11.3",
     "drizzle-orm": "^0.45.3",
-    "engine.io": "^6.6.11",
+    "engine.io": "^6.6.13",
     "nuxt": "4.5.2",
     "nuxt-security": "^2.6.0",
     "postgres": "^3.4.9",
